@@ -1,0 +1,11 @@
+Validation_Check,Observed,Expected,Status
+SHAP explanations,2184,2184,PASSED
+LIME explanations,2184,2184,PASSED
+SHAP-LIME comparison,42,42,PASSED
+Unique test sequences,21,21,PASSED
+Features per explanation,52,52,PASSED
+Matching feature combinations,2184,2184,PASSED
+Numerical SHAP values,1,1,PASSED
+Numerical LIME values,1,1,PASSED
+LIME fidelity values,1,1,PASSED
+Fault label consistency,1,1,PASSED
